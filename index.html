@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imobiliária - Seu Novo Lar</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Ícones Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1560185008-5a4d4f0c1a09?auto=format&fit=crop&w=1350&q=80') no-repeat center center;
+      background-size: cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    .overlay {
+      background: rgba(0,0,0,0.6);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .content {
+      position: relative;
+      z-index: 2;
+    }
+    footer {
+      background: #212529;
+      color: white;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Imobiliária</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#imoveis">Imóveis</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <div class="overlay"></div>
+    <div class="content text-center">
+      <h1 class="display-3 fw-bold">Encontre o Lar dos Seus Sonhos</h1>
+      <p class="lead">Segurança, confiança e os melhores imóveis para você e sua família.</p>
+      <a href="#imoveis" class="btn btn-primary btn-lg mt-3">Ver Imóveis</a>
+    </div>
+  </header>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Sobre Nós</h2>
+      <p class="lead">Somos uma imobiliária comprometida em oferecer os melhores imóveis com atendimento personalizado. Nosso objetivo é transformar sonhos em realidade, seja para comprar, vender ou alugar.</p>
+      <p><strong>CNPJ:</strong> 25.344.162/0001-78</p>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5">Nossos Serviços</h2>
+      <div class="row g-4">
+        <div class="col-md-4 text-center">
+          <i class="bi bi-house-door-fill display-4 text-primary"></i>
+          <h4 class="mt-3">Compra e Venda</h4>
+          <p>Auxiliamos você a comprar ou vender seu imóvel com segurança e praticidade.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <i class="bi bi-key-fill display-4 text-success"></i>
+          <h4 class="mt-3">Locação</h4>
+          <p>Encontre a casa ou apartamento ideal para alugar, com as melhores condições do mercado.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <i class="bi bi-shield-check display-4 text-danger"></i>
+          <h4 class="mt-3">Assessoria Jurídica</h4>
+          <p>Garantimos segurança em todas as etapas da negociação com suporte jurídico especializado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Imóveis -->
+  <section id="imoveis" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5">Imóveis em Destaque</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e66b4e2b3c2?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Casa">
+            <div class="card-body">
+              <h5 class="card-title">Casa Moderna</h5>
+              <p class="card-text">3 quartos, 2 banheiros, área gourmet. Localizada em bairro nobre.</p>
+              <a href="#contato" class="btn btn-outline-primary">Saiba Mais</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Apartamento">
+            <div class="card-body">
+              <h5 class="card-title">Apartamento Luxo</h5>
+              <p class="card-text">2 suítes, sala ampla, varanda gourmet. Condomínio com lazer completo.</p>
+              <a href="#contato" class="btn btn-outline-primary">Saiba Mais</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Sítio">
+            <div class="card-body">
+              <h5 class="card-title">Sítio Espaçoso</h5>
+              <p class="card-text">Ampla área verde, piscina e espaço para eventos. Ideal para lazer e descanso.</p>
+              <a href="#contato" class="btn btn-outline-primary">Saiba Mais</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">Entre em Contato</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome</label>
+              <input type="text" class="form-control" id="nome" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="mensagem" class="form-label">Mensagem</label>
+              <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p><i class="bi bi-telephone"></i> (11) 99999-9999 | <i class="bi bi-envelope"></i> contato@imobiliaria.com.br</p>
+      <p><i class="bi bi-geo-alt"></i> Rua Exemplo, 123 - São Paulo/SP</p>
+      <p class="mb-0">&copy; 2025 Imobiliária - CNPJ: 25.344.162/0001-78</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
